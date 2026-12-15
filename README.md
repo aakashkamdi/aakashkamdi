@@ -1,21 +1,29 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=verdalio&fontAlign=50&fontAlignY=38&fontSize=56&fontColor=f8f8f2&animation=fadeIn&customColorList=12&desc=%E3%82%88%E3%81%86%E3%81%93%E3%81%9D%20%E2%9C%A7%20welcome%20to%20my%20corner&descAlign=50&descAlignY=58&descSize=17" />
-</p>
+# Aakash Kamdi
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1100&color=BB9AF7&center=true&vCenter=true&width=640&lines=random+personal+projects;building+whatever+feels+fun;anime+mode%3A+always+on+%E2%9C%A8" />
-</p>
+I build free websites and tools for runners and for Pune. I work a corporate job here and train around it.
 
-<p align="center">&#127800; &#127800; &#127800;</p>
+Personal site: [aakashkamdi.com](https://aakashkamdi.com)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=verdalio&theme=tokyonight&hide_border=true" />
-</p>
+## Running
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=verdalio&color=blueviolet&style=for-the-badge&label=profile+views" />
-</p>
+**[PuneRunners](https://punerunners.com)** is a free running community for Pune. Members plan runs together in the WhatsApp community, and the site keeps the routes, races and club news in one place.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&customColorList=12" />
-</p>
+**[RunCal](https://runcal.link)** is a calendar of Indian races with entry deadlines, fees and results, plus an email before entries close. [Source](https://github.com/IndianRunners/runcal)
+
+**[DaudIndia](https://daudindia.vercel.app)** is a running encyclopedia in plain language: 49 articles and a 146-term glossary, written for Indian conditions. [Source](https://github.com/IndianRunners/DaudIndia)
+
+## Pune
+
+**[PeakPune](https://peakpune.com)** is a city guide to events, places, treks and metro trips in Pune. [Source](https://github.com/peakpune/peakpune)
+
+## Other things I made
+
+**[Streakwall](https://streakwall.vercel.app)** is a free lock screen wallpaper that counts down to your goal and refreshes itself every morning. [Source](https://github.com/verdalio/streakwall)
+
+**[Quiet Hours](https://quiet-hours-chi.vercel.app)** is soft music for slow evenings. [Source](https://github.com/verdalio/quiet-hours)
+
+**[OffScriptIndia](https://github.com/verdalio/offscriptindia)** is the public source for the r/offscriptindia community.
+
+## Android
+
+PunePedia, Sakshi and Daud India are apps I am building under the OverTime Labs name for the Play Store. Source stays private for now.
