@@ -10,7 +10,7 @@ Personal site: [aakashkamdi.com](https://aakashkamdi.com)
 
 **[RunCal](https://runcal.link)** is a calendar of Indian races with entry deadlines, fees and results, plus an email before entries close. [Source](https://github.com/IndianRunners/runcal)
 
-**[DaudIndia](https://daudindia.vercel.app)** is a running encyclopedia in plain language: 49 articles and a 146-term glossary, written for Indian conditions. [Source](https://github.com/IndianRunners/DaudIndia)
+**[DaudIndia](https://daudindia.vercel.app)** is a running encyclopedia in plain language, written for Indian conditions, with a glossary of every term a new runner meets. [Source](https://github.com/IndianRunners/DaudIndia)
 
 ## Pune
 
