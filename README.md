@@ -22,8 +22,6 @@ Personal site: [aakashkamdi.com](https://aakashkamdi.com)
 
 **[Quiet Hours](https://quiet-hours-chi.vercel.app)** is soft music for slow evenings. [Source](https://github.com/verdalio/quiet-hours)
 
-**[OffScriptIndia](https://github.com/verdalio/offscriptindia)** is the public source for the r/offscriptindia community.
-
 ## Android
 
 PunePedia, Sakshi and Daud India are apps I am building under the OverTime Labs name for the Play Store. Source stays private for now.
