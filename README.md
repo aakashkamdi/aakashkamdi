@@ -50,4 +50,3 @@ Store. The source stays private for now.
 ## Elsewhere
 
 - [aakashkamdi.com](https://aakashkamdi.com), my personal site
-- [Save my contact](https://contactaakash.vercel.app)
