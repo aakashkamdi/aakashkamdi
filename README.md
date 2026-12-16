@@ -37,10 +37,10 @@ in Pune. [Source](https://github.com/peakpune/peakpune)
 
 **[Streakwall](https://streakwall.vercel.app)** is a free lock screen wallpaper that counts down
 to your goal and refreshes itself every morning.
-[Source](https://github.com/verdalio/streakwall)
+[Source](https://github.com/aakashkamdi/streakwall)
 
 **[Quiet Hours](https://quiet-hours-chi.vercel.app)** is soft music for slow evenings.
-[Source](https://github.com/verdalio/quiet-hours)
+[Source](https://github.com/aakashkamdi/quiet-hours)
 
 ## Android
 
