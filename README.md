@@ -7,12 +7,7 @@ The biggest thing I have made is **RunCal**, an Indian race calendar. The oldest
 **PuneRunners**, a Pune running club that keeps the running routes in Pune, the races and the club
 news in one place.
 
-<!-- PHOTO: paste your photo here once the file is in this repo. Upload it as photo.jpg, then
-replace this comment with:
-
 <p align="center"><img src="./photo.jpg" width="240" alt="Aakash Kamdi"></p>
-
-Nothing renders until the file exists, so the page cannot break in the meantime. -->
 
 ## Running
 
