@@ -1,6 +1,6 @@
 # Aakash Kamdi
 
-I build free websites and tools for runners in India, and for Pune where I live and run. I have a
+I build websites and tools for runners in India, and for Pune where I live and run. I have a
 day job and I train around it.
 
 The biggest thing I have made is **RunCal**, an Indian race calendar. The oldest is
@@ -16,7 +16,7 @@ entry window, fees and results, and a reminder before entries close. On a race y
 shows the road to it from your own Strava runs, and it can add a line to your Strava activity
 after you run. [Source](https://github.com/IndianRunners/runcal)
 
-**[PuneRunners](https://punerunners.com)** is a free running club in Pune. Members plan runs
+**[PuneRunners](https://punerunners.com)** is a running club in Pune. Members plan runs
 together on WhatsApp, and the site keeps the running routes in Pune, the race listings and club
 news in one place. [Source](https://github.com/IndianRunners/punerunners)
 
@@ -35,7 +35,7 @@ in Pune. [Source](https://github.com/peakpune/peakpune)
 
 ## Smaller things
 
-**[Streakwall](https://streakwall.vercel.app)** is a free lock screen wallpaper that counts down
+**[Streakwall](https://streakwall.vercel.app)** is a lock screen wallpaper that counts down
 to your goal and refreshes itself every morning.
 [Source](https://github.com/aakashkamdi/streakwall)
 
