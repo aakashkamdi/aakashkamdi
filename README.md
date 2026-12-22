@@ -1,54 +1,68 @@
 # Aakash Kamdi
 
-I build websites and tools for runners in India, and for Pune where I live and run. I have a
+Runner in Pune. I build free tools for runners in India, and a guide to the city I run in. I have a
 day job and I train around it.
 
-The biggest thing I have made is **RunCal**, an Indian race calendar. The oldest is
-**PuneRunners**, a Pune running club that keeps the running routes in Pune, the races and the club
-news in one place.
+PuneRunners started in January 2026 out of the PuneTrekkers community. Most of what is below grew
+out of it. All of it is free, none of it needs an account, and most of the source is public.
 
-<p align="center"><img src="./photo.jpg" width="240" alt="Aakash Kamdi"></p>
+### Running
 
-## Running
+**🏃 [RunCal](https://runcal.link)** - India's running race calendar. Every race with its date,
+distances and entry window, and a who's-going layer on top: see who is going, who is going from
+your own city, and join a shakeout before the start line.
+`India's race calendar · Who's going · Your whole season as one link`
 
-**[RunCal](https://runcal.link)** is an Indian race calendar: every race with its date, distances,
-entry window, fees and results, and a reminder before entries close. On a race you are going to it
-shows the road to it from your own Strava runs, and it can add a line to your Strava activity
-after you run. [Source](https://github.com/IndianRunners/runcal)
+**🏃 [PuneRunners](https://punerunners.com)** - the club I started. Members plan runs in the
+WhatsApp community; the site keeps the routes, the race listings and the club news in one place.
+`Free to join · Every pace · No one runs alone`
 
-**[PuneRunners](https://punerunners.com)** is a running club in Pune. Members plan runs
-together on WhatsApp, and the site keeps the running routes in Pune, the race listings and club
-news in one place. [Source](https://github.com/IndianRunners/punerunners)
+**📚 [DaudIndia](https://daudindia.vercel.app)** - a running encyclopedia in plain language,
+written for Indian conditions: heat, monsoon, AQI and all.
+`49 articles · 146 glossary terms · Free for the community`
 
-**[DaudIndia](https://daudindia.vercel.app)** is a running encyclopedia in plain language, written
-for Indian conditions, with a glossary of every term a new runner meets.
-[Source](https://github.com/IndianRunners/DaudIndia)
+**🗓️ [Marathon India](https://marathonindia.vercel.app)** - the same race-calendar problem from a
+wider angle: India's races filtered by state, city and distance, refreshed from the organisers' own
+pages, with certification shown by its evidence rather than a blanket badge.
+`State, city and distance filters · Checked against the organiser's page`
 
-**[Marathon India](https://marathonindia.vercel.app)** is a second, wider view of the same
-problem: a race calendar for India, refreshed from the organisers' own pages, filtered by state,
-city and distance. [Source](https://github.com/IndianRunners/marathonindia)
+### Pune
 
-## Pune
+**📍 [PeakPune](https://peakpune.com)** - a guide to the interesting side of Pune: events, places,
+treks and metro journeys. A short list, every pick linked to its source.
+`Meet Nº 1, 28 November 2026 · Every pick linked to its source`
 
-**[PeakPune](https://peakpune.com)** is a city guide to events, places, treks and metro journeys
-in Pune. [Source](https://github.com/peakpune/peakpune)
+**🚲 [Morning Pedal](https://github.com/aakashkamdi/morningpedal)** - group cycle rides in Pune,
+run by PuneRunners. Two rules: no one rides alone, and helmet on, ears open.
 
-## Music
+**🎂 [PuneAfterhours](https://puneafterhours.vercel.app)** - the little corner for the AfterHours
+gang and r/PuneTonight: birthdays, meetup plans, who's in.
 
-**[offchart](https://offchart.anypath.link)** reads the Apple Music country charts and works out what
-a place is actually playing: what is big only here, what is new this week, and what the world
-shares. Every list exports as a tracklist, CSV or m3u so you can import it into whatever you
-listen on. [Source](https://github.com/aakashkamdi/offchart)
+### When I am not running
 
-## Smaller things
+**🎧 [offchart](https://offchart.anypath.link)** - what a place is actually playing. Pick a place
+and get four lists: what is charting there now, what is charting there and nowhere else, who is
+actually from there, and one line from each song. Any list exports as a tracklist, a CSV with ISRC
+or an m3u.
+`16 country charts · Rebuilt daily · No account, no key`
 
-**[Streakwall](https://streakwall.vercel.app)** is a lock screen wallpaper that counts down
-to your goal and refreshes itself every morning.
-[Source](https://github.com/aakashkamdi/streakwall)
+**🔒 [Streakwall](https://streakwall.vercel.app)** - a lock-screen wallpaper that counts down to
+your goal and redraws itself every morning. Strava, WHOOP, Oura, COROS and Garmin if you connect
+one; nothing to connect if you don't.
+`No account, no email, no ads · iPhone and Android · Eight serverless functions`
 
-**[Quiet Hours](https://quiet-hours-chi.vercel.app)** is soft music for slow evenings.
-[Source](https://github.com/aakashkamdi/quiet-hours)
+**🌙 [Quiet Hours](https://quiet-hours-chi.vercel.app)** - soft instrumentals for slow evenings.
 
-## Elsewhere
+### Also on this account
+
+**[useful-scripts](https://github.com/aakashkamdi/useful-scripts)** - the small scripts pulled out
+of the projects above and cleaned up to run on their own: Apple chart exports, an iCalendar feed,
+the India race-calendar fetcher.
+
+**[anypath](https://github.com/aakashkamdi/anypath)** - the site behind anypath.link, one page that
+indexes every place on that domain.
+
+### Elsewhere
 
 - [aakashkamdi.com](https://aakashkamdi.com), my personal site
+- [r/punerunners](https://www.reddit.com/r/punerunners), the club on Reddit
