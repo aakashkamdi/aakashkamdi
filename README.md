@@ -36,7 +36,7 @@ treks and metro journeys. A short list, every pick linked to its source.
 run by PuneRunners. Two rules: no one rides alone, and helmet on, ears open.
 
 **🎂 [PuneAfterhours](https://puneafterhours.vercel.app)** - the little corner for the AfterHours
-gang and r/PuneTonight: birthdays, meetup plans, who's in.
+gang and r/PuneTonight: birthdays, meetup plans, who's in. (scraped)
 
 ### When I am not running
 
