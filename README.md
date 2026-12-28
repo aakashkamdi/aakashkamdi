@@ -32,11 +32,11 @@ pages, with certification shown by its evidence rather than a blanket badge.
 treks and metro journeys. A short list, every pick linked to its source.
 `Meet Nº 1, 28 November 2026 · Every pick linked to its source`
 
-**🚲 [Morning Pedal](https://github.com/aakashkamdi/morningpedal)** - group cycle rides in Pune,
-run by PuneRunners. Two rules: no one rides alone, and helmet on, ears open.
+**🚲 [Morning Pedal](https://morningpedal.vercel.app)** - group cycle rides in Pune, run by
+PuneRunners. Two rules: no one rides alone, and helmet on, ears open.
 
 **🎂 [PuneAfterhours](https://puneafterhours.vercel.app)** - the little corner for the AfterHours
-gang and r/PuneTonight: birthdays, meetup plans, who's in. (scraped)
+gang and r/PuneTonight: birthdays, meetup plans, who's in.
 
 ### When I am not running
 
