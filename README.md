@@ -1,6 +1,6 @@
 # Aakash Kamdi
 
-Runner in Pune. I build free tools for runners in India, and a guide to the city I run in. I have a
+Runner in Pune. I build tools for runners in India, and a guide to the city I run in. I have a
 day job and I train around it.
 
 PuneRunners started in January 2026 out of the PuneTrekkers community. Most of what is below grew
